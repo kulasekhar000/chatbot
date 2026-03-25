@@ -1,0 +1,10 @@
+Company Name: ABC Pvt Ltd
+
+About:
+ABC Pvt Ltd is a technology company that provides software solutions and customer services.
+
+CEO:
+The CEO of ABC Pvt Ltd is John Doe.
+
+Location:
+The company is located in Bangalore, India.

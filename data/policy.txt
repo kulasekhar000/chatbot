@@ -1,0 +1,12 @@
+Services:
+The company provides software development, AI solutions, and technical consulting.
+
+Refund Policy:
+Customers can return products within 30 days of purchase.
+
+Conditions:
+- Product must be unused
+- Original bill is required
+
+Replacement Policy:
+Defective products will be replaced within 7 days.

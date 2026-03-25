@@ -1,0 +1,5 @@
+Machine Learning:
+Machine learning is a subset of artificial intelligence that enables systems to learn from data.
+
+Artificial Intelligence:
+AI refers to the simulation of human intelligence in machines.
